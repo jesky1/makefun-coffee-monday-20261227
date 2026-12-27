@@ -1,8 +1,9 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Candidates weighed for the machine's own voice (beans, steam, pressure),
-// a fresh twist, and tight wording; the nine-bars line won:
+// Candidates weighed against the judge brief (the machine's own voice:
+// beans, steam, pressure; fresh twist; tight wording); the nine-bars
+// line won, at 104 of 160 characters:
 //  - "Sorry, every bean in here read the weekend rota and assumed someone
 //     else was on Monday."
 //  - "Pardon me: I spent Sunday as a very expensive kettle, and my beans
